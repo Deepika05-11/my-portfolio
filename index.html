@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Deepika S | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+}
+
+/* HEADER */
+
+header{
+background:#ffffff;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+padding:15px;
+position:sticky;
+top:0;
+}
+
+.nav-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1100px;
+margin:auto;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#2563eb;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav ul li a{
+color:#1e293b;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#2563eb;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:40px;
+color:#2563eb;
+}
+
+.hero p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* SECTION */
+
+section{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+.card{
+background:#ffffff;
+padding:30px;
+border-radius:10px;
+margin-top:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#2563eb;
+margin-bottom:15px;
+}
+
+/* SKILLS */
+
+.skills{
+list-style:none;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:12px;
+}
+
+.skills li{
+background:#2563eb;
+color:white;
+padding:10px;
+border-radius:6px;
+text-align:center;
+}
+
+/* CV BUTTON */
+
+.cv-btn{
+background:#2563eb;
+color:white;
+padding:10px 16px;
+border-radius:6px;
+font-weight:bold;
+display:inline-block;
+}
+
+.cv-btn:hover{
+background:#1d4ed8;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#ffffff;
+margin-top:40px;
+box-shadow:0 -2px 8px rgba(0,0,0,0.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav-container">
+<div class="logo">Deepika S</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#cv">CV</a></li>
+</ul>
+</nav>
+
+</div>
+</header>
+
+<section class="hero" id="home">
+<h1>Deepika S</h1>
+<p>B.Sc Computer Science Student</p>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About Me</h2>
+
+<p>
+I am Deepika S currently pursuing B.Sc Computer Science at SDNB Vaishnav College for Women. 
+I have knowledge in Python, HTML, CSS and JavaScript. I also completed certifications in 
+Machine Learning, IoT and React JS internship. I am interested in learning new technologies 
+and improving my programming skills.
+</p>
+
+</div>
+</section>
+
+<section id="skills">
+<div class="card">
+<h2>Skills</h2>
+
+<ul class="skills">
+<li>Python</li>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Machine Learning</li>
+<li>React JS</li>
+<li>Typewriting</li>
+</ul>
+
+</div>
+</section>
+
+<section id="education">
+<div class="card">
+<h2>Education</h2>
+
+<p><b>College:</b> SDNB Vaishnav College for Women</p>
+<p><b>Degree:</b> B.Sc Computer Science</p>
+<p><b>CGPA:</b> 8.13</p>
+<p><b>Year of Graduation:</b> 2025</p>
+
+</div>
+</section>
+
+<section id="cv">
+<div class="card">
+<h2>Upload / Download CV</h2>
+
+<input type="file" accept=".pdf,.doc,.docx">
+<br><br>
+
+<a href="cv.pdf" class="cv-btn" download>Download My CV</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Deepika S | Portfolio</p>
+</footer>
+
+</body>
+</html>
